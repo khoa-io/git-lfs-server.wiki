@@ -122,6 +122,7 @@ git> git --git-dir=/srv/git/github.com/khoa-io/git-lfs-sample-repo.git lfs fetch
 If the repo is up-to-date, you can tweak your `~/.gitconfig` to use the mirror(s) instead of GitHub:
 ```sh
 git config --global url.ssh://git@GIT_SERVER/srv/git/github.com.insteadOf ssh://git@github.com
+git config --global http."YOUR_SERVER_URL.sslverify" false
 ```
 Please read [`url.<base>.insteadOf` - Git Docs](https://git-scm.com/docs/git-config#Documentation/git-config.txt-urlltbasegtinsteadOf).
 
