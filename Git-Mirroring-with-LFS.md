@@ -115,8 +115,14 @@ Now that `git-lfs-server` is installed and started, it's time to test it with a 
 If you haven't clone the [sample LFS repo](https://github.com/khoa-io/git-lfs-sample-repo.git), now you can do it as a git user:
 ```sh
 $ ssh git@GIT_SERVER
+git> help
 git> git clone --mirror https://github.com/khoa-io/git-lfs-sample-repo.git  /srv/git/github.com/khoa-io/git-lfs-sample-repo.git
 git> git --git-dir=/srv/git/github.com/khoa-io/git-lfs-sample-repo.git lfs fetch --all
 ```
+If the repo is up-to-date, you can tweak your `~/.gitconfig` to use the mirror(s) instead of GitHub:
+```sh
+git config --global url.ssh://git@GIT_SERVER/srv/git/github.com.insteadOf ssh://git@github.com
+```
+Please read [`url.<base>.insteadOf` - Git Docs](https://git-scm.com/docs/git-config#Documentation/git-config.txt-urlltbasegtinsteadOf).
 
 That's it!
