@@ -112,7 +112,7 @@ Now that `git-lfs-server` is installed and started, it's time to test it with a 
 
 # Git Mirroring with LFS
 
-If you haven't clone the [sample LFS repo](https://github.com/khoa-io/git-lfs-sample-repo.git), now you can do it as a git user:
+If you haven't cloned the [sample LFS repo](https://github.com/khoa-io/git-lfs-sample-repo.git), now you can do it as a git user:
 ```sh
 $ ssh git@GIT_SERVER
 git> help
