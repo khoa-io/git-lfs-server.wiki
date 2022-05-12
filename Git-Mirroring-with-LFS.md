@@ -125,5 +125,10 @@ git config --global url.ssh://git@GIT_SERVER/srv/git/github.com.insteadOf ssh://
 git config --global http."YOUR_SERVER_URL.sslverify" false
 ```
 Please read [`url.<base>.insteadOf` - Git Docs](https://git-scm.com/docs/git-config#Documentation/git-config.txt-urlltbasegtinsteadOf).
+Now, to check that your configure is correct, run:
+```sh
+GIT_TRACE=1 GIT_TRANSFER_TRACE=true GIT_CURL_VERBOSE=true git clone git@github.com/khoa-io/git-lfs-sample-repo.git
+```
+Git should go get the repo at `ssh://git@GIT_SERVER/srv/git/github.com/khoa-io/git-lfs-sample-repo.git` instead of `ssh://git@github.com/khoa-io/git-lfs-sample-repo.git`.
 
 That's it!
